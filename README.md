@@ -1,5 +1,5 @@
 # Konghaizhuan
-Konghaizhuan
+
 一篇名叫空海传的AI小说，不针对任何人，切勿对号入座
 
 
